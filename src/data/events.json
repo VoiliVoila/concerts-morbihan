@@ -1,55 +1,16 @@
 {
-  "genere_le": "2026-11-28T13:52:43.213Z",
-  "total": 32,
+  "genere_le": "2026-11-29T13:57:03.528Z",
+  "total": 28,
   "par_secteur": {
     "vannes": 24,
     "auray": 1,
-    "lorient": 7,
+    "lorient": 3,
     "lorient-rade": 0,
     "erdeven": 0,
     "etel": 0,
     "quiberon": 0
   },
   "events": [
-    {
-      "id": "hydrophone:alforelconcertdessine|2026-11-28",
-      "fin": "2026-11-28T10:30:00",
-      "titre": "Alf & Orel : CONCERT DESSINÉ",
-      "debut": "2026-11-28T10:30:00",
-      "ville": "Lorient",
-      "lieu": "Hydrophone",
-      "secteur": "lorient",
-      "description": "",
-      "image": "https://www.hydrophone.fr/local/cache-gd2/13/14deed09949e50b0629667bcb31aeb.png?1789464840",
-      "url": "https://www.hydrophone.fr/Alf-Orel-CONCERT-DESSINE-586.html",
-      "source": "hydrophone"
-    },
-    {
-      "id": "opendatasoft:ezeli|2026-11-28",
-      "fin": "2026-11-28T21:00:00",
-      "titre": "EZELI",
-      "debut": "2026-11-28T21:00:00",
-      "ville": "Lorient",
-      "lieu": "L'EMBARCADÈRE",
-      "secteur": "lorient",
-      "description": "dans le cadre du Festival Culture Bar-Bars",
-      "image": "https://img.openagenda.com/main/942f3f2a01754cb496bfab3825119054.base.image.jpg",
-      "url": "https://openagenda.com/festival-culture-bar-bars/events/ezeli",
-      "source": "opendatasoft"
-    },
-    {
-      "id": "opendatasoft:hamasaari|2026-11-28",
-      "fin": "2026-11-28T21:00:00",
-      "titre": "HamaSaari",
-      "debut": "2026-11-28T21:00:00",
-      "ville": "Lorient",
-      "lieu": "BAR D'EN FACE",
-      "secteur": "lorient",
-      "description": "dans le cadre du Festival Culture Bar-Bars",
-      "image": "https://img.openagenda.com/main/0b4ab436240a4b3ab87e52528e1c388e.base.image.jpg",
-      "url": "https://openagenda.com/festival-culture-bar-bars/events/hamasaari",
-      "source": "opendatasoft"
-    },
     {
       "id": "echonova:foireauxdisques|2026-11-29",
       "fin": "2026-11-29T00:00:00",
@@ -90,19 +51,6 @@
       "source": "opendatasoft"
     },
     {
-      "id": "echonova:bienvenueauclubdessoundsystemsauxscenesglobalesquiracontelescaraibesaujourdhui|2026-12-04",
-      "fin": "2026-12-04T00:00:00",
-      "titre": "Bienvenue au club : des sound systems aux scènes globales, qui raconte les Caraïbes aujourd’hui ?",
-      "debut": "2026-12-04T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "conference, pour-tous-tes",
-      "image": "https://lechonova.com/uploads/2026/02/bac-1.jpg",
-      "url": "https://lechonova.com/evenement/bienvenue-au-club-des-sound-systems-aux-scenes-globales-qui-raconte-les-caraibes-aujourdhui/",
-      "source": "echonova"
-    },
-    {
       "id": "echonova:bambymachartleymalaureinsdjsetaftershow|2026-12-04",
       "fin": "2026-12-04T00:00:00",
       "titre": "Bamby + Mac Hartley + Malaureins (dj set aftershow)",
@@ -113,6 +61,19 @@
       "description": "bouyon, dancehall, shatta",
       "image": "https://lechonova.com/uploads/2026/06/bamby-shtogun-1920-1080.jpg",
       "url": "https://lechonova.com/evenement/bamby-guests/",
+      "source": "echonova"
+    },
+    {
+      "id": "echonova:bienvenueauclubdessoundsystemsauxscenesglobalesquiracontelescaraibesaujourdhui|2026-12-04",
+      "fin": "2026-12-04T00:00:00",
+      "titre": "Bienvenue au club : des sound systems aux scènes globales, qui raconte les Caraïbes aujourd’hui ?",
+      "debut": "2026-12-04T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "conference, pour-tous-tes",
+      "image": "https://lechonova.com/uploads/2026/02/bac-1.jpg",
+      "url": "https://lechonova.com/evenement/bienvenue-au-club-des-sound-systems-aux-scenes-globales-qui-raconte-les-caraibes-aujourdhui/",
       "source": "echonova"
     },
     {
@@ -400,19 +361,6 @@
       "image": "https://img.openagenda.com/main/854bddd2fcb3427d834e108274a3311e.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/ariane-bonzini-lechonova-saint-ave",
       "source": "opendatasoft"
-    },
-    {
-      "id": "hydrophone:alforelconcertdessine|2027-11-27",
-      "fin": "2027-11-27T15:15:00",
-      "titre": "Alf & Orel : CONCERT DESSINÉ",
-      "debut": "2027-11-27T15:15:00",
-      "ville": "Lorient",
-      "lieu": "Hydrophone",
-      "secteur": "lorient",
-      "description": "",
-      "image": "https://www.hydrophone.fr/local/cache-gd2/e7/b211a458ad013701f97d21450e5f33.png?1789464381",
-      "url": "https://www.hydrophone.fr/Alf-Orel-CONCERT-DESSINE-SCOLAIRE.html",
-      "source": "hydrophone"
     },
     {
       "id": "opendatasoft:illusionvannes2027|2027-12-11",
