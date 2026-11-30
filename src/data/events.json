@@ -1,8 +1,8 @@
 {
-  "genere_le": "2026-11-29T13:57:03.528Z",
-  "total": 28,
+  "genere_le": "2026-11-30T16:33:37.289Z",
+  "total": 27,
   "par_secteur": {
-    "vannes": 24,
+    "vannes": 23,
     "auray": 1,
     "lorient": 3,
     "lorient-rade": 0,
@@ -11,19 +11,6 @@
     "quiberon": 0
   },
   "events": [
-    {
-      "id": "echonova:foireauxdisques|2026-11-29",
-      "fin": "2026-11-29T00:00:00",
-      "titre": "FOIRE AUX DISQUES",
-      "debut": "2026-11-29T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "foire",
-      "image": "https://lechonova.com/uploads/2026/07/site.jpg",
-      "url": "https://lechonova.com/evenement/foire-aux-disques-2/",
-      "source": "echonova"
-    },
     {
       "id": "echonova:eiffelcentdetresses|2026-12-03",
       "fin": "2026-12-03T00:00:00",
@@ -51,19 +38,6 @@
       "source": "opendatasoft"
     },
     {
-      "id": "echonova:bambymachartleymalaureinsdjsetaftershow|2026-12-04",
-      "fin": "2026-12-04T00:00:00",
-      "titre": "Bamby + Mac Hartley + Malaureins (dj set aftershow)",
-      "debut": "2026-12-04T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "bouyon, dancehall, shatta",
-      "image": "https://lechonova.com/uploads/2026/06/bamby-shtogun-1920-1080.jpg",
-      "url": "https://lechonova.com/evenement/bamby-guests/",
-      "source": "echonova"
-    },
-    {
       "id": "echonova:bienvenueauclubdessoundsystemsauxscenesglobalesquiracontelescaraibesaujourdhui|2026-12-04",
       "fin": "2026-12-04T00:00:00",
       "titre": "Bienvenue au club : des sound systems aux scènes globales, qui raconte les Caraïbes aujourd’hui ?",
@@ -74,6 +48,19 @@
       "description": "conference, pour-tous-tes",
       "image": "https://lechonova.com/uploads/2026/02/bac-1.jpg",
       "url": "https://lechonova.com/evenement/bienvenue-au-club-des-sound-systems-aux-scenes-globales-qui-raconte-les-caraibes-aujourdhui/",
+      "source": "echonova"
+    },
+    {
+      "id": "echonova:bambymachartleymalaureinsdjsetaftershow|2026-12-04",
+      "fin": "2026-12-04T00:00:00",
+      "titre": "Bamby + Mac Hartley + Malaureins (dj set aftershow)",
+      "debut": "2026-12-04T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "bouyon, dancehall, shatta",
+      "image": "https://lechonova.com/uploads/2026/06/bamby-shtogun-1920-1080.jpg",
+      "url": "https://lechonova.com/evenement/bamby-guests/",
       "source": "echonova"
     },
     {
