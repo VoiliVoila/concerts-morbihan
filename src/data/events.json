@@ -1,8 +1,8 @@
 {
-  "genere_le": "2026-12-01T23:26:42.892Z",
-  "total": 28,
+  "genere_le": "2026-12-03T04:35:06.769Z",
+  "total": 30,
   "par_secteur": {
-    "vannes": 24,
+    "vannes": 26,
     "auray": 1,
     "lorient": 3,
     "lorient-rade": 0,
@@ -298,6 +298,19 @@
       "source": "echonova"
     },
     {
+      "id": "echonova:lesramsuz|2027-03-18",
+      "fin": "2027-03-18T00:00:00",
+      "titre": "LESRAM + SUZ",
+      "debut": "2027-03-18T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "rap",
+      "image": "https://lechonova.com/uploads/2026/12/lesram-site.jpg",
+      "url": "https://lechonova.com/evenement/lesram-suz/",
+      "source": "echonova"
+    },
+    {
       "id": "echonova:alainchamfort|2027-03-21",
       "fin": "2027-03-21T00:00:00",
       "titre": "ALAIN CHAMFORT",
@@ -361,6 +374,19 @@
       "image": "https://img.openagenda.com/main/854bddd2fcb3427d834e108274a3311e.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/ariane-bonzini-lechonova-saint-ave",
       "source": "opendatasoft"
+    },
+    {
+      "id": "echonova:youssefswatts|2027-04-17",
+      "fin": "2027-04-17T00:00:00",
+      "titre": "YOUSSEF SWATT’S",
+      "debut": "2027-04-17T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "rap",
+      "image": "https://lechonova.com/uploads/2026/12/yousssef-site.jpg",
+      "url": "https://lechonova.com/evenement/youssef-swatts/",
+      "source": "echonova"
     },
     {
       "id": "opendatasoft:illusionvannes2027|2027-12-11",
