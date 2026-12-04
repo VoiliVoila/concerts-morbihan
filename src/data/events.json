@@ -1,42 +1,16 @@
 {
-  "genere_le": "2026-12-03T04:35:06.769Z",
-  "total": 30,
+  "genere_le": "2026-12-04T05:43:00.237Z",
+  "total": 34,
   "par_secteur": {
-    "vannes": 26,
+    "vannes": 24,
     "auray": 1,
     "lorient": 3,
     "lorient-rade": 0,
-    "erdeven": 0,
+    "erdeven": 6,
     "etel": 0,
     "quiberon": 0
   },
   "events": [
-    {
-      "id": "echonova:eiffelcentdetresses|2026-12-03",
-      "fin": "2026-12-03T00:00:00",
-      "titre": "EIFFEL + CENT DETRESSES",
-      "debut": "2026-12-03T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "rock",
-      "image": "https://lechonova.com/uploads/2026/04/eiffel-site.jpg",
-      "url": "https://lechonova.com/evenement/eiffel-premiere-partie/",
-      "source": "echonova"
-    },
-    {
-      "id": "opendatasoft:eiffelpremierepartie|2026-12-03",
-      "fin": "2026-12-03T20:00:00",
-      "titre": "EIFFEL + première partie",
-      "debut": "2026-12-03T20:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Echonova",
-      "secteur": "vannes",
-      "description": "Organisé par BASE PRODUCTION 👯 Placement libre et debout 🌭🥤 Bar et Restauration sur place EIFFEL Chanteur-Auteur-Compositeur-Multi-instrumentiste et Réalisateur, Romain Humeau a enregistré 12…",
-      "image": "https://img.openagenda.com/main/72f3869f65814ec88045119b423d2611.base.image.jpg",
-      "url": "https://openagenda.com/shotgun/events/eiffel-premiere-partie",
-      "source": "opendatasoft"
-    },
     {
       "id": "echonova:bienvenueauclubdessoundsystemsauxscenesglobalesquiracontelescaraibesaujourdhui|2026-12-04",
       "fin": "2026-12-04T00:00:00",
@@ -62,6 +36,32 @@
       "image": "https://lechonova.com/uploads/2026/06/bamby-shtogun-1920-1080.jpg",
       "url": "https://lechonova.com/evenement/bamby-guests/",
       "source": "echonova"
+    },
+    {
+      "id": "coota:nyko22h|2026-12-04",
+      "fin": "2026-12-04T00:00:00",
+      "titre": "NYKO - 22h",
+      "debut": "2026-12-04T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "Garage Funk",
+      "image": "https://lecoota.fr/images/thumb/1796287377.jpeg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
+    },
+    {
+      "id": "coota:thomastaylorquartet22h|2026-12-05",
+      "fin": "2026-12-05T00:00:00",
+      "titre": "Thomas Taylor Quartet - 22h",
+      "debut": "2026-12-05T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "Pop Rock Folk",
+      "image": "https://lecoota.fr/images/thumb/1796287812.jpeg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
     },
     {
       "id": "echonova:bongojoenightcocanhayallamikukingayisobacyrilbongojoedjset|2026-12-10",
@@ -90,6 +90,19 @@
       "source": "echonova"
     },
     {
+      "id": "coota:magui22h|2026-12-11",
+      "fin": "2026-12-11T00:00:00",
+      "titre": "Magui - 22h",
+      "debut": "2026-12-11T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "Techno Rap Sénégalais",
+      "image": "https://lecoota.fr/images/thumb/1796287947.jpeg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
+    },
+    {
       "id": "echonova:subodyssey6channelonereemshotkurunsoundsystem|2026-12-12",
       "fin": "2026-12-12T00:00:00",
       "titre": "SUB ODYSSEY #6 : CHANNEL ONE + REEMSHOT + KÜRÜN SOUND SYSTEM",
@@ -101,6 +114,19 @@
       "image": "https://lechonova.com/uploads/2026/07/banniere-shotgun-subodyssey6-jaune.jpg",
       "url": "https://lechonova.com/evenement/sub-odyssey-6-channel-one-reemshot-kurun-sound-system/",
       "source": "echonova"
+    },
+    {
+      "id": "coota:pax22h|2026-12-12",
+      "fin": "2026-12-12T00:00:00",
+      "titre": "PAX - 22H",
+      "debut": "2026-12-12T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "Afro Groove",
+      "image": "https://lecoota.fr/images/thumb/1796288240.jpeg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
     },
     {
       "id": "opendatasoft:illusion2026lorient|2026-12-12",
@@ -153,6 +179,32 @@
       "image": "https://lechonova.com/uploads/2025/06/477577698-1312028209903896-8190957387047402375-n.jpg",
       "url": "https://lechonova.com/evenement/vannes-all-star-16/",
       "source": "echonova"
+    },
+    {
+      "id": "coota:giljoggingettons22h|2026-12-19",
+      "fin": "2026-12-19T00:00:00",
+      "titre": "Gil Jogging et Ton's - 22H",
+      "debut": "2026-12-19T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "Electro Groove Loufoque",
+      "image": "https://lecoota.fr/images/thumb/1796288374.jpeg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
+    },
+    {
+      "id": "coota:djrakam22h|2026-12-26",
+      "fin": "2026-12-26T00:00:00",
+      "titre": "Dj Rakam - 22H",
+      "debut": "2026-12-26T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "Techno",
+      "image": "https://lecoota.fr/images/thumb/1796288551.jpeg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
     },
     {
       "id": "echonova:burgerbangtumador|2027-01-23",
