@@ -1,55 +1,16 @@
 {
-  "genere_le": "2026-12-04T05:43:00.237Z",
+  "genere_le": "2026-12-05T13:59:25.406Z",
   "total": 34,
   "par_secteur": {
-    "vannes": 24,
+    "vannes": 23,
     "auray": 1,
-    "lorient": 3,
+    "lorient": 4,
     "lorient-rade": 0,
     "erdeven": 6,
     "etel": 0,
     "quiberon": 0
   },
   "events": [
-    {
-      "id": "echonova:bienvenueauclubdessoundsystemsauxscenesglobalesquiracontelescaraibesaujourdhui|2026-12-04",
-      "fin": "2026-12-04T00:00:00",
-      "titre": "Bienvenue au club : des sound systems aux scènes globales, qui raconte les Caraïbes aujourd’hui ?",
-      "debut": "2026-12-04T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "conference, pour-tous-tes",
-      "image": "https://lechonova.com/uploads/2026/02/bac-1.jpg",
-      "url": "https://lechonova.com/evenement/bienvenue-au-club-des-sound-systems-aux-scenes-globales-qui-raconte-les-caraibes-aujourdhui/",
-      "source": "echonova"
-    },
-    {
-      "id": "echonova:bambymachartleymalaureinsdjsetaftershow|2026-12-04",
-      "fin": "2026-12-04T00:00:00",
-      "titre": "Bamby + Mac Hartley + Malaureins (dj set aftershow)",
-      "debut": "2026-12-04T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "bouyon, dancehall, shatta",
-      "image": "https://lechonova.com/uploads/2026/06/bamby-shtogun-1920-1080.jpg",
-      "url": "https://lechonova.com/evenement/bamby-guests/",
-      "source": "echonova"
-    },
-    {
-      "id": "coota:nyko22h|2026-12-04",
-      "fin": "2026-12-04T00:00:00",
-      "titre": "NYKO - 22h",
-      "debut": "2026-12-04T00:00:00",
-      "ville": "Erdeven",
-      "lieu": "Le Coota",
-      "secteur": "erdeven",
-      "description": "Garage Funk",
-      "image": "https://lecoota.fr/images/thumb/1796287377.jpeg",
-      "url": "https://lecoota.fr/concert",
-      "source": "coota"
-    },
     {
       "id": "coota:thomastaylorquartet22h|2026-12-05",
       "fin": "2026-12-05T00:00:00",
@@ -207,6 +168,19 @@
       "source": "coota"
     },
     {
+      "id": "coota:lebaldanslepiedaveccrashstrass22h|2026-12-30",
+      "fin": "2026-12-30T00:00:00",
+      "titre": "Le Bal Dans Le Pied Avec Crash & Strass - 22H",
+      "debut": "2026-12-30T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "Musique Festive",
+      "image": "https://lecoota.fr/images/thumb/1796288704.jpeg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
+    },
+    {
       "id": "echonova:burgerbangtumador|2027-01-23",
       "fin": "2027-01-23T00:00:00",
       "titre": "BURGER BANG + TU M’ADOR",
@@ -244,6 +218,19 @@
       "image": "https://lechonova.com/uploads/2026/06/le-slouanges-site.jpg",
       "url": "https://lechonova.com/evenement/les-louanges-guests/",
       "source": "echonova"
+    },
+    {
+      "id": "hydrophone:foreverpavot|2027-01-29",
+      "fin": "2027-01-29T20:30:00",
+      "titre": "Forever Pavot",
+      "debut": "2027-01-29T20:30:00",
+      "ville": "Lorient",
+      "lieu": "Hydrophone",
+      "secteur": "lorient",
+      "description": "",
+      "image": "https://www.hydrophone.fr/local/cache-gd2/ab/2f3c932410a0f33576acd01fd7acd5.jpg?1796373533",
+      "url": "https://www.hydrophone.fr/Forever-Pavot.html",
+      "source": "hydrophone"
     },
     {
       "id": "echonova:martabothlanephotons|2027-02-05",
@@ -426,6 +413,19 @@
       "image": "https://img.openagenda.com/main/854bddd2fcb3427d834e108274a3311e.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/ariane-bonzini-lechonova-saint-ave",
       "source": "opendatasoft"
+    },
+    {
+      "id": "echonova:gemrozsim01bloodyanjirosaliedu38|2027-04-16",
+      "fin": "2027-04-16T00:00:00",
+      "titre": "Gemroz + Sim01 + Bloody$anji + Rosaliedu38",
+      "debut": "2027-04-16T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "rap",
+      "image": "https://lechonova.com/uploads/2026/12/bloodysanji-site.jpg",
+      "url": "https://lechonova.com/evenement/gemroz-sim01-bloodyanji-rosaliedu38/",
+      "source": "echonova"
     },
     {
       "id": "echonova:youssefswatts|2027-04-17",
