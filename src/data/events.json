@@ -1,29 +1,16 @@
 {
-  "genere_le": "2026-12-05T13:59:25.406Z",
-  "total": 34,
+  "genere_le": "2026-12-06T14:10:30.016Z",
+  "total": 35,
   "par_secteur": {
     "vannes": 23,
     "auray": 1,
     "lorient": 4,
     "lorient-rade": 0,
     "erdeven": 6,
-    "etel": 0,
+    "etel": 1,
     "quiberon": 0
   },
   "events": [
-    {
-      "id": "coota:thomastaylorquartet22h|2026-12-05",
-      "fin": "2026-12-05T00:00:00",
-      "titre": "Thomas Taylor Quartet - 22h",
-      "debut": "2026-12-05T00:00:00",
-      "ville": "Erdeven",
-      "lieu": "Le Coota",
-      "secteur": "erdeven",
-      "description": "Pop Rock Folk",
-      "image": "https://lecoota.fr/images/thumb/1796287812.jpeg",
-      "url": "https://lecoota.fr/concert",
-      "source": "coota"
-    },
     {
       "id": "echonova:bongojoenightcocanhayallamikukingayisobacyrilbongojoedjset|2026-12-10",
       "fin": "2026-12-10T00:00:00",
@@ -114,6 +101,19 @@
       "image": "https://lechonova.com/uploads/2026/07/afterwork-site.jpg",
       "url": "https://lechonova.com/evenement/afterwork-de-noel/",
       "source": "echonova"
+    },
+    {
+      "id": "coota:hocineetbrieuc22h|2026-12-18",
+      "fin": "2026-12-18T00:00:00",
+      "titre": "HOCINE ET BRIEUC 22H",
+      "debut": "2026-12-18T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "JAZZ MANOUCHE BLUES BERBERE",
+      "image": "https://lecoota.fr/images/thumb/1796480743.jpg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
     },
     {
       "id": "opendatasoft:lacollab4jacidorexorder23knkt|2026-12-18",
@@ -374,6 +374,19 @@
       "image": "https://lechonova.com/uploads/2026/10/teddy-site.jpg",
       "url": "https://lechonova.com/evenement/teddybear-safia-nolin/",
       "source": "echonova"
+    },
+    {
+      "id": "opendatasoft:concertdesoutieneucalyptus2027|2027-04-02",
+      "fin": "2027-04-02T18:00:00",
+      "titre": "Concert de Soutien-Eucalyptus-2027",
+      "debut": "2027-04-02T18:00:00",
+      "ville": "Locoal-Mendon",
+      "lieu": "Salle Émeraude",
+      "secteur": "etel",
+      "description": "Concert de soutien & Tremplin de l’Euca On se retrouve avant l’été ? Vendredi 2 avril 2027, on vous donne rendez-vous à la salle Émeraude de Locoal-Mendon pour cinq concerts en soutien au festival…",
+      "image": "https://img.openagenda.com/main/7631d4d0345f4ff3b6a8a3700401e4fa.base.image.jpg",
+      "url": "https://openagenda.com/shotgun/events/concert-de-soutien-eucalyptus-2027",
+      "source": "opendatasoft"
     },
     {
       "id": "echonova:noepreszowpremierepartie|2027-04-03",
