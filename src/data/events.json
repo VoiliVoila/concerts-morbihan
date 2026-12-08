@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-07T16:39:19.466Z",
+  "genere_le": "2026-12-08T16:12:33.079Z",
   "total": 35,
   "par_secteur": {
     "vannes": 23,
@@ -285,6 +285,19 @@
       "source": "hydrophone"
     },
     {
+      "id": "echonova:echoriddimclub4joeyorkethesunvizorsrudepandadjset|2027-02-12",
+      "fin": "2027-02-12T00:00:00",
+      "titre": "ECHO RIDDIM CLUB #4 : JOE YORKE + THE SUNVIZORS + RUDE PANDA (DJ SET)",
+      "debut": "2027-02-12T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "dub, reggae",
+      "image": "https://lechonova.com/uploads/2026/12/joe-yorke.jpg",
+      "url": "https://lechonova.com/evenement/echo-riddim-club-4-joe-yorke-the-sunvizors-rude-panda-dj-set/",
+      "source": "echonova"
+    },
+    {
       "id": "echonova:youmandirtydancingcollectiveelectroparty|2027-02-13",
       "fin": "2027-02-13T00:00:00",
       "titre": "YOU MAN (Dirty Dancing Collective Electro Party)",
@@ -426,19 +439,6 @@
       "image": "https://img.openagenda.com/main/854bddd2fcb3427d834e108274a3311e.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/ariane-bonzini-lechonova-saint-ave",
       "source": "opendatasoft"
-    },
-    {
-      "id": "echonova:gemrozsim01bloodyanjirosaliedu38|2027-04-16",
-      "fin": "2027-04-16T00:00:00",
-      "titre": "Gemroz + Sim01 + Bloody$anji + Rosaliedu38",
-      "debut": "2027-04-16T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "rap",
-      "image": "https://lechonova.com/uploads/2026/12/bloodysanji-site.jpg",
-      "url": "https://lechonova.com/evenement/gemroz-sim01-bloodyanji-rosaliedu38/",
-      "source": "echonova"
     },
     {
       "id": "echonova:youssefswatts|2027-04-17",
