@@ -1,8 +1,8 @@
 {
-  "genere_le": "2026-12-09T18:41:03.139Z",
-  "total": 35,
+  "genere_le": "2026-12-10T20:33:59.038Z",
+  "total": 37,
   "par_secteur": {
-    "vannes": 23,
+    "vannes": 25,
     "auray": 1,
     "lorient": 4,
     "lorient-rade": 0,
@@ -181,6 +181,19 @@
       "source": "coota"
     },
     {
+      "id": "opendatasoft:nouvelancosta2027|2026-12-31",
+      "fin": "2026-12-31T23:00:00",
+      "titre": "NOUVEL AN COSTA 2027",
+      "debut": "2026-12-31T23:00:00",
+      "ville": "Vannes",
+      "lieu": "Vannes",
+      "secteur": "vannes",
+      "description": "Pour célébrer le passage à la nouvelle année, le Costa Café vous prépare une nuit placée sous le signe de la fête, du partage et de la musique électronique ! Le 31 décembre, on laisse les bonnes…",
+      "image": "https://img.openagenda.com/main/575cf402fd5648c8852b820e0a8ba18c.base.image.jpg",
+      "url": "https://openagenda.com/shotgun/events/nouvel-an-costa-2027",
+      "source": "opendatasoft"
+    },
+    {
       "id": "echonova:burgerbangtumador|2027-01-23",
       "fin": "2027-01-23T00:00:00",
       "titre": "BURGER BANG + TU M’ADOR",
@@ -324,9 +337,9 @@
       "source": "echonova"
     },
     {
-      "id": "echonova:chloe|2027-02-27",
+      "id": "echonova:chloeromanesantarelli|2027-02-27",
       "fin": "2027-02-27T00:00:00",
-      "titre": "CHLOÉ",
+      "titre": "CHLOÉ + ROMANE SANTARELLI",
       "debut": "2027-02-27T00:00:00",
       "ville": "Saint-Avé",
       "lieu": "L'Échonova",
@@ -439,6 +452,19 @@
       "image": "https://img.openagenda.com/main/854bddd2fcb3427d834e108274a3311e.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/ariane-bonzini-lechonova-saint-ave",
       "source": "opendatasoft"
+    },
+    {
+      "id": "echonova:seanbloodyanjirosaliedu38|2027-04-16",
+      "fin": "2027-04-16T00:00:00",
+      "titre": "SEAN + Bloody$anji + Rosaliedu38",
+      "debut": "2027-04-16T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "rap",
+      "image": "https://lechonova.com/uploads/2026/12/sean-site.jpg",
+      "url": "https://lechonova.com/evenement/sean-bloodyanji-rosaliedu38/",
+      "source": "echonova"
     },
     {
       "id": "echonova:youssefswattspremierepartie|2027-04-17",
