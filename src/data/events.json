@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-10T20:33:59.038Z",
+  "genere_le": "2026-12-11T21:42:03.088Z",
   "total": 37,
   "par_secteur": {
     "vannes": 25,
@@ -11,19 +11,6 @@
     "quiberon": 0
   },
   "events": [
-    {
-      "id": "echonova:bongojoenightcocanhayallamikukingayisobacyrilbongojoedjset|2026-12-10",
-      "fin": "2026-12-10T00:00:00",
-      "titre": "BONGO JOE NIGHT ! COCANHA + YALLA MIKU + KING AYISOBA + Cyril Bongo Joe Dj Set",
-      "debut": "2026-12-10T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "global-groove, transe, world-underground",
-      "image": "https://lechonova.com/uploads/2026/07/coznanan.jpg",
-      "url": "https://lechonova.com/evenement/bongo-joe-night-cocanha-yalla-miku-king-ayisoba-cyril-bongo-joe-dj-set/",
-      "source": "echonova"
-    },
     {
       "id": "echonova:spontusguestsoireedes30ansdugroupe|2026-12-11",
       "fin": "2026-12-11T00:00:00",
@@ -386,6 +373,19 @@
       "description": "chanson",
       "image": "https://lechonova.com/uploads/2026/10/alain-site.jpg",
       "url": "https://lechonova.com/evenement/alain-chamfort/",
+      "source": "echonova"
+    },
+    {
+      "id": "echonova:rutheedjunopremierepartie|2027-03-26",
+      "fin": "2027-03-26T00:00:00",
+      "titre": "RUTHEE + (D)JUNO + première partie",
+      "debut": "2027-03-26T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "rap",
+      "image": "https://lechonova.com/uploads/2026/12/ruthee-site.jpg",
+      "url": "https://lechonova.com/evenement/djuno-ruthee/",
       "source": "echonova"
     },
     {
