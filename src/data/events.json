@@ -1,42 +1,16 @@
 {
-  "genere_le": "2026-12-11T21:42:03.088Z",
-  "total": 37,
+  "genere_le": "2026-12-12T20:24:11.069Z",
+  "total": 36,
   "par_secteur": {
-    "vannes": 25,
+    "vannes": 24,
     "auray": 1,
     "lorient": 4,
-    "lorient-rade": 0,
-    "erdeven": 6,
+    "lorient-rade": 1,
+    "erdeven": 5,
     "etel": 1,
     "quiberon": 0
   },
   "events": [
-    {
-      "id": "echonova:spontusguestsoireedes30ansdugroupe|2026-12-11",
-      "fin": "2026-12-11T00:00:00",
-      "titre": "SPONTUS & GUEST : soirée des 30 ans du groupe !",
-      "debut": "2026-12-11T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "trad",
-      "image": "https://lechonova.com/uploads/2026/07/spontus.jpg",
-      "url": "https://lechonova.com/evenement/spontus-guest/",
-      "source": "echonova"
-    },
-    {
-      "id": "coota:magui22h|2026-12-11",
-      "fin": "2026-12-11T00:00:00",
-      "titre": "Magui - 22h",
-      "debut": "2026-12-11T00:00:00",
-      "ville": "Erdeven",
-      "lieu": "Le Coota",
-      "secteur": "erdeven",
-      "description": "Techno Rap Sénégalais",
-      "image": "https://lecoota.fr/images/thumb/1796287947.jpeg",
-      "url": "https://lecoota.fr/concert",
-      "source": "coota"
-    },
     {
       "id": "echonova:subodyssey6channelonereemshotkurunsoundsystem|2026-12-12",
       "fin": "2026-12-12T00:00:00",
@@ -478,6 +452,19 @@
       "image": "https://lechonova.com/uploads/2026/12/yousssef-site.jpg",
       "url": "https://lechonova.com/evenement/youssef-swatts/",
       "source": "echonova"
+    },
+    {
+      "id": "opendatasoft:lechantdeleucalyptus14|2027-07-23",
+      "fin": "2027-07-23T18:00:00",
+      "titre": "Le chant de l'Eucalyptus #14",
+      "debut": "2027-07-23T18:00:00",
+      "ville": "Plouhinec",
+      "lieu": "Le Chant de l'Eucalyptus",
+      "secteur": "lorient-rade",
+      "description": "Festival du Chant de l’Eucalyptus 2027 Vendredi 23 et samedi 24 juillet 2027 Le Rano · Plouhinec (Morbihan) Les 23 et 24 juillet 2027, on se retrouve au Rano, à Plouhinec, pour la 14ᵉ édition du…",
+      "image": "https://img.openagenda.com/main/67b1c7261966457f8a4dcdd213844d76.base.image.jpg",
+      "url": "https://openagenda.com/shotgun/events/le-chant-de-leucalyptus-14",
+      "source": "opendatasoft"
     },
     {
       "id": "opendatasoft:illusionvannes2027|2027-12-11",
