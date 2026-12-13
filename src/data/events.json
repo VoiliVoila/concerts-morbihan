@@ -1,55 +1,16 @@
 {
-  "genere_le": "2026-12-12T20:24:11.069Z",
-  "total": 36,
+  "genere_le": "2026-12-13T19:42:34.086Z",
+  "total": 37,
   "par_secteur": {
-    "vannes": 24,
+    "vannes": 27,
     "auray": 1,
-    "lorient": 4,
+    "lorient": 3,
     "lorient-rade": 1,
-    "erdeven": 5,
+    "erdeven": 4,
     "etel": 1,
     "quiberon": 0
   },
   "events": [
-    {
-      "id": "echonova:subodyssey6channelonereemshotkurunsoundsystem|2026-12-12",
-      "fin": "2026-12-12T00:00:00",
-      "titre": "SUB ODYSSEY #6 : CHANNEL ONE + REEMSHOT + KÜRÜN SOUND SYSTEM",
-      "debut": "2026-12-12T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "dub",
-      "image": "https://lechonova.com/uploads/2026/07/banniere-shotgun-subodyssey6-jaune.jpg",
-      "url": "https://lechonova.com/evenement/sub-odyssey-6-channel-one-reemshot-kurun-sound-system/",
-      "source": "echonova"
-    },
-    {
-      "id": "coota:pax22h|2026-12-12",
-      "fin": "2026-12-12T00:00:00",
-      "titre": "PAX - 22H",
-      "debut": "2026-12-12T00:00:00",
-      "ville": "Erdeven",
-      "lieu": "Le Coota",
-      "secteur": "erdeven",
-      "description": "Afro Groove",
-      "image": "https://lecoota.fr/images/thumb/1796288240.jpeg",
-      "url": "https://lecoota.fr/concert",
-      "source": "coota"
-    },
-    {
-      "id": "opendatasoft:illusion2026lorient|2026-12-12",
-      "fin": "2026-12-12T19:00:00",
-      "titre": "ILLUSION 2026 - Lorient",
-      "debut": "2026-12-12T19:00:00",
-      "ville": "Lanester",
-      "lieu": "Parc des Expositions Lorient Bretagne Sud",
-      "secteur": "lorient",
-      "description": "ILLUSION LORIENT – BZH ÉDITION XXL Après un SOLD OUT à Lorient en décembre 2024 et une édition SOLD OUT à Vannes en décembre 2025, ILLUSION est de retour en terre bretonne ! Rendez-vous le 12…",
-      "image": "https://img.openagenda.com/main/5e5dd1e4e5c54894a072d497c0e77305.base.image.jpg",
-      "url": "https://openagenda.com/shotgun/events/illusion-2026-lorient",
-      "source": "opendatasoft"
-    },
     {
       "id": "echonova:afterworkdenoel|2026-12-17",
       "fin": "2026-12-17T00:00:00",
@@ -272,6 +233,19 @@
       "source": "echonova"
     },
     {
+      "id": "opendatasoft:echoriddimclub4joeyorkethesunvizorsrudepanda|2027-02-12",
+      "fin": "2027-02-12T20:00:00",
+      "titre": "ECHO RIDDIM CLUB #4 : JOE YORKE + THE SUNVIZORS + RUDE PANDA",
+      "debut": "2027-02-12T20:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Echonova",
+      "secteur": "vannes",
+      "description": "⏰ Ouverture des portes : 20H00 – Début des concerts : 20H30 🌭🍻 Bar et Restauration sur place 👯 PLACEMENT libre et debout JOE YORKE : De la scène soundsystem aux stages des grands festivals, le…",
+      "image": "https://img.openagenda.com/main/a28e797e0d094e1b950f2a2e5c7428af.base.image.jpg",
+      "url": "https://openagenda.com/shotgun/events/echo-riddim-club-4-joe-yorke-the-sunvizors-rude-panda",
+      "source": "opendatasoft"
+    },
+    {
       "id": "echonova:youmandirtydancingcollectiveelectroparty|2027-02-13",
       "fin": "2027-02-13T00:00:00",
       "titre": "YOU MAN (Dirty Dancing Collective Electro Party)",
@@ -363,6 +337,19 @@
       "source": "echonova"
     },
     {
+      "id": "opendatasoft:rutheedjuno|2027-03-26",
+      "fin": "2027-03-26T20:00:00",
+      "titre": "RUTHEE + (D)JUNO",
+      "debut": "2027-03-26T20:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Echonova",
+      "secteur": "vannes",
+      "description": "⏰ Ouverture des portes : 20H00 – Début des concerts : 20H30 🌭🍻 Bar et Restauration sur place 👯 PLACEMENT libre et debout ✌️Pour toute question : billetterie@lechonova.com RUTHEE Ruthee fait…",
+      "image": "https://img.openagenda.com/main/c87b5fcc067e4e7c9f60af99679b9ff3.base.image.jpg",
+      "url": "https://openagenda.com/shotgun/events/ruthee-djuno",
+      "source": "opendatasoft"
+    },
+    {
       "id": "echonova:teddybearsafianolin|2027-04-02",
       "fin": "2027-04-02T00:00:00",
       "titre": "TEDDYBEAR + SAFIA NOLIN",
@@ -441,6 +428,19 @@
       "source": "echonova"
     },
     {
+      "id": "opendatasoft:seanbloodysanjirosaliedu38|2027-04-16",
+      "fin": "2027-04-16T20:00:00",
+      "titre": "SEAN +BLOODYSANJI + ROSALIEDU38",
+      "debut": "2027-04-16T20:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Echonova",
+      "secteur": "vannes",
+      "description": "⏰ Ouverture des portes : 20H00 – Début des concerts : 20H30 🌭🍻 Bar et Restauration sur place 👯 PLACEMENT libre et debout SEAN Rares sont les artistes qui restent discrets et ne dévoilent pas tout…",
+      "image": "https://img.openagenda.com/main/5dc0872871744168a522d958f39938b9.base.image.jpg",
+      "url": "https://openagenda.com/shotgun/events/sean-bloodysanji-rosaliedu38",
+      "source": "opendatasoft"
+    },
+    {
       "id": "echonova:youssefswattspremierepartie|2027-04-17",
       "fin": "2027-04-17T00:00:00",
       "titre": "YOUSSEF SWATT’S + première partie",
@@ -452,6 +452,19 @@
       "image": "https://lechonova.com/uploads/2026/12/yousssef-site.jpg",
       "url": "https://lechonova.com/evenement/youssef-swatts/",
       "source": "echonova"
+    },
+    {
+      "id": "opendatasoft:youssefswatts|2027-04-17",
+      "fin": "2027-04-17T20:00:00",
+      "titre": "YOUSSEF SWATT'S",
+      "debut": "2027-04-17T20:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Echonova",
+      "secteur": "vannes",
+      "description": "⏰ Ouverture des portes : 20H00 – Début des concerts : 20H30 ❤️ Si vous aimez : Ben PLG, Youssoupha et le renouveau de belles plumes du rap conscient 🌭🍻 Bar et Restauration sur place 👯 PLACEMENT…",
+      "image": "https://img.openagenda.com/main/399bf36f16f14c1294e6cf68f72ee215.base.image.jpg",
+      "url": "https://openagenda.com/shotgun/events/youssef-swatts-2840734",
+      "source": "opendatasoft"
     },
     {
       "id": "opendatasoft:lechantdeleucalyptus14|2027-07-23",
