@@ -1,8 +1,8 @@
 {
-  "genere_le": "2026-12-13T19:42:34.086Z",
-  "total": 37,
+  "genere_le": "2026-12-14T21:57:57.031Z",
+  "total": 38,
   "par_secteur": {
-    "vannes": 27,
+    "vannes": 28,
     "auray": 1,
     "lorient": 3,
     "lorient-rade": 1,
@@ -259,9 +259,9 @@
       "source": "echonova"
     },
     {
-      "id": "echonova:zeliepremierepartie|2027-02-20",
+      "id": "echonova:zeliearkange|2027-02-20",
       "fin": "2027-02-20T00:00:00",
-      "titre": "ZÉLIE + PREMIÈRE PARTIE",
+      "titre": "ZÉLIE + ARKANGE",
       "debut": "2027-02-20T00:00:00",
       "ville": "Saint-Avé",
       "lieu": "L'Échonova",
@@ -311,9 +311,9 @@
       "source": "echonova"
     },
     {
-      "id": "echonova:alainchamfort|2027-03-21",
+      "id": "echonova:alainchamfortmelissende|2027-03-21",
       "fin": "2027-03-21T00:00:00",
-      "titre": "ALAIN CHAMFORT",
+      "titre": "ALAIN CHAMFORT + MÉLISSENDE",
       "debut": "2027-03-21T00:00:00",
       "ville": "Saint-Avé",
       "lieu": "L'Échonova",
@@ -322,6 +322,19 @@
       "image": "https://lechonova.com/uploads/2026/10/alain-site.jpg",
       "url": "https://lechonova.com/evenement/alain-chamfort/",
       "source": "echonova"
+    },
+    {
+      "id": "opendatasoft:alainchamfort|2027-03-21",
+      "fin": "2027-03-21T18:00:00",
+      "titre": "ALAIN CHAMFORT",
+      "debut": "2027-03-21T18:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Echonova",
+      "secteur": "vannes",
+      "description": "⏰ Ouverture des portes : 18H00 – Début des concerts : 18H30 🌭🍻 Bar et Restauration sur place (Foodtrucks ou petite restauration au bar. Offre variable selon le foodtruck ou les soirées. Option…",
+      "image": "https://img.openagenda.com/main/0e98adcc902749cabf7b04149d206ea5.base.image.jpg",
+      "url": "https://openagenda.com/shotgun/events/alain-chamfort-3366934",
+      "source": "opendatasoft"
     },
     {
       "id": "echonova:rutheedjunopremierepartie|2027-03-26",
@@ -376,9 +389,9 @@
       "source": "opendatasoft"
     },
     {
-      "id": "echonova:noepreszowpremierepartie|2027-04-03",
+      "id": "echonova:noepreszowgam1|2027-04-03",
       "fin": "2027-04-03T00:00:00",
-      "titre": "NOE PRESZOW + première partie",
+      "titre": "NOÉ PRESZOW + GAM1",
       "debut": "2027-04-03T00:00:00",
       "ville": "Saint-Avé",
       "lieu": "L'Échonova",
