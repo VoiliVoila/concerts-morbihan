@@ -1,10 +1,10 @@
 {
-  "genere_le": "2026-12-16T15:47:31.595Z",
-  "total": 44,
+  "genere_le": "2026-12-17T11:26:43.284Z",
+  "total": 56,
   "par_secteur": {
-    "vannes": 32,
+    "vannes": 40,
     "auray": 1,
-    "lorient": 4,
+    "lorient": 8,
     "lorient-rade": 1,
     "erdeven": 4,
     "etel": 1,
@@ -46,7 +46,7 @@
       "lieu": "Quéven",
       "secteur": "lorient",
       "description": "🔗 La Collab #4 w/ JACIDOREX, Aft6r, KNKT 🔗 Le premier jour des vacances de Noël, direction le V-Club pour lancer les festivités comme il se doit. Préparez-vous à une nuit sous haute tension avec…",
-      "image": "https://img.openagenda.com/main/560e6d74ec0042c1a2e74b6265a16741.base.image.jpg",
+      "image": "https://img.openagenda.com/main/2cc63e64bd95485dbb443611ff6e7143.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/la-collab-4-jacidorex-aft6r-knkt",
       "source": "opendatasoft"
     },
@@ -155,6 +155,19 @@
       "source": "echonova"
     },
     {
+      "id": "opendatasoft:monpremieropera|2027-01-23",
+      "fin": "2027-01-23T16:00:00",
+      "titre": "Mon Premier Opéra",
+      "debut": "2027-01-23T16:00:00",
+      "ville": "VANNES",
+      "lieu": "Le Zygo Comédie",
+      "secteur": "vannes",
+      "description": "Et si l’opéra devenait un jeu d’enfant ? \"Mon premier Opéra\" invite les enfants (et les grands qui les accompagnent !) à un voyage joyeux et immersif au cœur de la musique et de la voix.",
+      "image": "https://img.openagenda.com/main/1429cd5e66b64d5784da75b581d561b5.base.image.jpg",
+      "url": "https://openagenda.com/fnac-spectacles/events/mon-premier-opera-8626739",
+      "source": "opendatasoft"
+    },
+    {
       "id": "echonova:bondimanchewinterstory|2027-01-24",
       "fin": "2027-01-24T00:00:00",
       "titre": "BON DIMANCHE ! : Winter Story",
@@ -220,9 +233,22 @@
       "source": "echonova"
     },
     {
-      "id": "echonova:meteoralinkinparktribute|2027-02-06",
+      "id": "echonova:bienvenueauclubcyclemusiqueselectroniques1captersoninstrument|2027-02-05",
+      "fin": "2027-02-05T00:00:00",
+      "titre": "BIENVENUE AU CLUB : Cycle musiques électroniques #1 – Capter son instrument",
+      "debut": "2027-02-05T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "electro",
+      "image": "https://lechonova.com/uploads/2026/12/site-1.jpg",
+      "url": "https://lechonova.com/evenement/bienvenue-au-club-cycle-musiques-electroniques-1-capter-son-instrument/",
+      "source": "echonova"
+    },
+    {
+      "id": "echonova:meteoralinkinparktributesystemize|2027-02-06",
       "fin": "2027-02-06T00:00:00",
-      "titre": "METEORA – LINKIN PARK TRIBUTE",
+      "titre": "METEORA – LINKIN PARK TRIBUTE + SYSTEMIZE",
       "debut": "2027-02-06T00:00:00",
       "ville": "Saint-Avé",
       "lieu": "L'Échonova",
@@ -243,6 +269,19 @@
       "description": "Fans de Linkin Park, METEORA est de retour à L’Echonova le 6 février 2027 ! Plongez dans un live intense de 1h30, à la fois puissant et chargé d’émotion, qui revisite les plus grands classiques de…",
       "image": "https://img.openagenda.com/main/61706a45b6534aa4852d273f64e2a548.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/meteora-systemize",
+      "source": "opendatasoft"
+    },
+    {
+      "id": "opendatasoft:revnoirsometimesifeelyousometimesidonttour|2027-02-10",
+      "fin": "2027-02-10T20:00:00",
+      "titre": "Revnoir - Sometimes I Feel you, Sometimes I Don't Tour",
+      "debut": "2027-02-10T20:00:00",
+      "ville": "LORIENT",
+      "lieu": "Hydrophone",
+      "secteur": "lorient",
+      "description": "REVNOIR est un groupe de metalcore français formé en 2023 par Maxime Rodriguez-Medallo , Julien Ho-Tong, Robin Leneutre et Kaz Nakazawa.Leur premier single, « Bang Bang », sorti en septembre 2023, a…",
+      "image": "https://img.openagenda.com/main/852638203b374492925ba65dfb05264d.base.image.jpg",
+      "url": "https://openagenda.com/fnac-spectacles/events/revnoir-sometimes-i-feel-you-sometimes-i-dont-tour-222266",
       "source": "opendatasoft"
     },
     {
@@ -270,6 +309,32 @@
       "image": "https://lechonova.com/uploads/2026/12/joe-yorke.jpg",
       "url": "https://lechonova.com/evenement/echo-riddim-club-4-joe-yorke-the-sunvizors-rude-panda-dj-set/",
       "source": "echonova"
+    },
+    {
+      "id": "opendatasoft:leloupquivoulaitfairedelamusiquetournee|2027-02-12",
+      "fin": "2027-02-12T19:00:00",
+      "titre": "Le Loup Qui Voulait Faire de la Musique - Tournée",
+      "debut": "2027-02-12T19:00:00",
+      "ville": "PLOEMEUR",
+      "lieu": "Océanis",
+      "secteur": "lorient",
+      "description": ".** Le loup qui voulait faire de la musique **\"Il était une fois un loup qui adorait la musique.",
+      "image": "https://img.openagenda.com/main/c3403a793fdc4cdfaae33efb169bd7be.base.image.jpg",
+      "url": "https://openagenda.com/fnac-spectacles/events/le-loup-qui-voulait-faire-de-la-musique-tournee-4716712",
+      "source": "opendatasoft"
+    },
+    {
+      "id": "opendatasoft:leloupquivoulaitfairedelamusique|2027-02-12",
+      "fin": "2027-02-12T19:00:00",
+      "titre": "LE LOUP QUI VOULAIT FAIRE DE LA MUSIQUE",
+      "debut": "2027-02-12T19:00:00",
+      "ville": "Ploemeur",
+      "lieu": "l'Océanis",
+      "secteur": "lorient",
+      "description": "** Le loup qui voulait faire de la musique ** \"Il était une fois un loup qui adorait la musique. A la moindre note, ses moustaches frémissaient, sa queue se tortillait… il fallait le voir se…",
+      "image": "https://img.openagenda.com/main/3e515a926f0e462a914f43396d8da1a7.base.image.jpg",
+      "url": "https://openagenda.com/seeticket/events/le-loup-qui-voulait-faire-de-la-musique-182356",
+      "source": "opendatasoft"
     },
     {
       "id": "opendatasoft:echoriddimclub4joeyorkethesunvizorsrudepanda|2027-02-12",
@@ -337,6 +402,32 @@
       "source": "echonova"
     },
     {
+      "id": "echonova:balancesouvertesatoem|2027-03-05",
+      "fin": "2027-03-05T00:00:00",
+      "titre": "BALANCES OUVERTES : ATOEM",
+      "debut": "2027-03-05T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "decouverte",
+      "image": "https://lechonova.com/uploads/2026/12/atoem-site.jpg",
+      "url": "https://lechonova.com/evenement/balances-ouvertes-atoem/",
+      "source": "echonova"
+    },
+    {
+      "id": "echonova:labonumusiqueavecatoeminitiationauxmodulaires|2027-03-06",
+      "fin": "2027-03-06T00:00:00",
+      "titre": "LABONUMUSIQUE AVEC ATOEM : Initiation aux modulaires",
+      "debut": "2027-03-06T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "electro-modulaire",
+      "image": "https://lechonova.com/uploads/2026/12/atoem-site.jpg",
+      "url": "https://lechonova.com/evenement/labonumusique-avec-atoem/",
+      "source": "echonova"
+    },
+    {
       "id": "echonova:lajunglepremierepartie|2027-03-12",
       "fin": "2027-03-12T00:00:00",
       "titre": "LA JUNGLE + première partie",
@@ -373,6 +464,19 @@
       "description": "rap",
       "image": "https://lechonova.com/uploads/2026/12/lesram-site.jpg",
       "url": "https://lechonova.com/evenement/lesram-suz/",
+      "source": "echonova"
+    },
+    {
+      "id": "echonova:bienvenueauclubcyclemusiqueselectroniques2composerparcouches|2027-03-19",
+      "fin": "2027-03-19T00:00:00",
+      "titre": "BIENVENUE AU CLUB : Cycle musiques électroniques #2 – Composer par couches",
+      "debut": "2027-03-19T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "electro",
+      "image": "https://lechonova.com/uploads/2026/12/site-1.jpg",
+      "url": "https://lechonova.com/evenement/bienvenue-au-club-cycle-musiques-electroniques-2-composer-par-couches/",
       "source": "echonova"
     },
     {
@@ -428,6 +532,19 @@
       "source": "echonova"
     },
     {
+      "id": "echonova:aperosonorefestivalragesacree|2027-04-01",
+      "fin": "2027-04-01T00:00:00",
+      "titre": "APÉRO SONORE : FESTIVAL RAGE SACRÉE",
+      "debut": "2027-04-01T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "experimentale, new-trad, pop",
+      "image": "https://lechonova.com/uploads/2026/12/illu-rage-sacree.jpg",
+      "url": "https://lechonova.com/evenement/apero-sonore-festival-rage-sacree/",
+      "source": "echonova"
+    },
+    {
       "id": "echonova:teddybearsafianolin|2027-04-02",
       "fin": "2027-04-02T00:00:00",
       "titre": "TEDDYBEAR + SAFIA NOLIN",
@@ -480,6 +597,19 @@
       "source": "opendatasoft"
     },
     {
+      "id": "echonova:bienvenueauclubcyclemusiqueselectroniques3musiquealimage|2027-04-09",
+      "fin": "2027-04-09T00:00:00",
+      "titre": "BIENVENUE AU CLUB : Cycle musiques électroniques #3 – Musique à l’image",
+      "debut": "2027-04-09T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "electro",
+      "image": "https://lechonova.com/uploads/2026/12/site-1.jpg",
+      "url": "https://lechonova.com/evenement/bienvenue-au-club-cycle-musiques-electroniques-3-musique-a-limage/",
+      "source": "echonova"
+    },
+    {
       "id": "opendatasoft:arianebonzinilechonovasaintave|2027-04-10",
       "fin": "2027-04-10T20:00:00",
       "titre": "ARIANE BONZINI - L'Echonova - Saint-Avé",
@@ -491,6 +621,19 @@
       "image": "https://img.openagenda.com/main/854bddd2fcb3427d834e108274a3311e.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/ariane-bonzini-lechonova-saint-ave",
       "source": "opendatasoft"
+    },
+    {
+      "id": "echonova:carteblancheaucrd|2027-04-11",
+      "fin": "2027-04-11T00:00:00",
+      "titre": "CARTE BLANCHE AU CRD",
+      "debut": "2027-04-11T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "crd",
+      "image": "https://lechonova.com/uploads/2026/07/insomnia.jpg",
+      "url": "https://lechonova.com/evenement/carte-blanche-au-crd/",
+      "source": "echonova"
     },
     {
       "id": "echonova:seanbloodyanjirosaliedu38|2027-04-16",
@@ -556,6 +699,19 @@
       "image": "https://lechonova.com/uploads/2026/12/site.jpg",
       "url": "https://lechonova.com/evenement/bagad-de-vannes-release-party-de-melinerion/",
       "source": "echonova"
+    },
+    {
+      "id": "opendatasoft:electrodeluxe|2027-05-21",
+      "fin": "2027-05-21T20:30:00",
+      "titre": "Electro Deluxe",
+      "debut": "2027-05-21T20:30:00",
+      "ville": "PLOEMEUR",
+      "lieu": "Océanis",
+      "secteur": "lorient",
+      "description": "Présenté par Caramba Culture LiveUn groupe inclassable !",
+      "image": "https://img.openagenda.com/main/2c8a66742bb5410db3b97abbb3692aaf.base.image.jpg",
+      "url": "https://openagenda.com/fnac-spectacles/events/electro-deluxe-9470582",
+      "source": "opendatasoft"
     },
     {
       "id": "opendatasoft:lechantdeleucalyptus14|2027-07-23",
