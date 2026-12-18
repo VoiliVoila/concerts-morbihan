@@ -1,29 +1,16 @@
 {
-  "genere_le": "2026-12-17T11:26:43.284Z",
-  "total": 56,
+  "genere_le": "2026-12-18T10:56:21.377Z",
+  "total": 59,
   "par_secteur": {
-    "vannes": 40,
+    "vannes": 41,
     "auray": 1,
     "lorient": 8,
     "lorient-rade": 1,
-    "erdeven": 4,
+    "erdeven": 6,
     "etel": 1,
     "quiberon": 1
   },
   "events": [
-    {
-      "id": "echonova:afterworkdenoel|2026-12-17",
-      "fin": "2026-12-17T00:00:00",
-      "titre": "AFTERWORK DE NOËL",
-      "debut": "2026-12-17T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "noel",
-      "image": "https://lechonova.com/uploads/2026/07/afterwork-site.jpg",
-      "url": "https://lechonova.com/evenement/afterwork-de-noel/",
-      "source": "echonova"
-    },
     {
       "id": "coota:hocineetbrieuc22h|2026-12-18",
       "fin": "2026-12-18T00:00:00",
@@ -363,6 +350,19 @@
       "source": "echonova"
     },
     {
+      "id": "coota:grainesdesel22h30|2027-02-19",
+      "fin": "2027-02-19T00:00:00",
+      "titre": "GRAINES DE SEL 22H30",
+      "debut": "2027-02-19T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "FUSION POPULAIRE",
+      "image": "https://lecoota.fr/images/thumb/1797538732.jpg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
+    },
+    {
       "id": "echonova:zeliearkange|2027-02-20",
       "fin": "2027-02-20T00:00:00",
       "titre": "ZÉLIE + ARKANGE",
@@ -376,6 +376,19 @@
       "source": "echonova"
     },
     {
+      "id": "coota:einia22h30|2027-02-20",
+      "fin": "2027-02-20T00:00:00",
+      "titre": "EINIA 22H30",
+      "debut": "2027-02-20T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "JAZZ",
+      "image": "https://lecoota.fr/images/thumb/1797539190.jpg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
+    },
+    {
       "id": "echonova:chloeromanesantarelli|2027-02-27",
       "fin": "2027-02-27T00:00:00",
       "titre": "CHLOÉ + ROMANE SANTARELLI",
@@ -386,6 +399,19 @@
       "description": "electro, live",
       "image": "https://lechonova.com/uploads/2026/11/site.jpg",
       "url": "https://lechonova.com/evenement/chloe/",
+      "source": "echonova"
+    },
+    {
+      "id": "echonova:balancesouvertesatoem|2027-03-05",
+      "fin": "2027-03-05T00:00:00",
+      "titre": "BALANCES OUVERTES : ATOEM",
+      "debut": "2027-03-05T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "decouverte",
+      "image": "https://lechonova.com/uploads/2026/12/atoem-site.jpg",
+      "url": "https://lechonova.com/evenement/balances-ouvertes-atoem/",
       "source": "echonova"
     },
     {
@@ -402,17 +428,17 @@
       "source": "echonova"
     },
     {
-      "id": "echonova:balancesouvertesatoem|2027-03-05",
-      "fin": "2027-03-05T00:00:00",
-      "titre": "BALANCES OUVERTES : ATOEM",
-      "debut": "2027-03-05T00:00:00",
+      "id": "opendatasoft:warmuppanoramasurumiatoemyenkovorah|2027-03-05",
+      "fin": "2027-03-05T22:00:00",
+      "titre": "WARM UP PANORAMAS : URUMI + ATOEM + YENKOV + ORAH",
+      "debut": "2027-03-05T22:00:00",
       "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
+      "lieu": "L'Echonova",
       "secteur": "vannes",
-      "description": "decouverte",
-      "image": "https://lechonova.com/uploads/2026/12/atoem-site.jpg",
-      "url": "https://lechonova.com/evenement/balances-ouvertes-atoem/",
-      "source": "echonova"
+      "description": "⏰ Ouverture des portes : 22H00 – 04H00 Soirée interdite aux mineurs 🌭🍻 Bar et Restauration sur place (Foodtrucks ou petite restauration au bar. Offre variable selon le foodtruck ou les soirées.…",
+      "image": "https://img.openagenda.com/main/8b128e4fb2414473a701218a6784889b.base.image.jpg",
+      "url": "https://openagenda.com/shotgun/events/warm-up-panoramas-atoem-yenkov-urumi-orah",
+      "source": "opendatasoft"
     },
     {
       "id": "echonova:labonumusiqueavecatoeminitiationauxmodulaires|2027-03-06",
@@ -500,7 +526,7 @@
       "ville": "Saint-Avé",
       "lieu": "L'Échonova",
       "secteur": "vannes",
-      "description": "rap",
+      "description": "rnb, soul",
       "image": "https://lechonova.com/uploads/2026/12/ruthee-site.jpg",
       "url": "https://lechonova.com/evenement/djuno-ruthee/",
       "source": "echonova"
@@ -569,6 +595,19 @@
       "image": "https://img.openagenda.com/main/7631d4d0345f4ff3b6a8a3700401e4fa.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/concert-de-soutien-eucalyptus-2027",
       "source": "opendatasoft"
+    },
+    {
+      "id": "echonova:bienvenueauclubfabriquedunalbumavecnoepreszow|2027-04-03",
+      "fin": "2027-04-03T00:00:00",
+      "titre": "BIENVENUE AU CLUB : Fabrique d’un album avec Noé Preszow",
+      "debut": "2027-04-03T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "places-limitees",
+      "image": "https://lechonova.com/uploads/2026/12/site2.jpg",
+      "url": "https://lechonova.com/evenement/bienvenue-au-club-fabrique-dun-album-avec-noe-preszow/",
+      "source": "echonova"
     },
     {
       "id": "echonova:noepreszowgam1|2027-04-03",
@@ -722,7 +761,7 @@
       "lieu": "Le Chant de l'Eucalyptus",
       "secteur": "lorient-rade",
       "description": "Festival du Chant de l’Eucalyptus 2027 Vendredi 23 et samedi 24 juillet 2027 Le Rano · Plouhinec (Morbihan) Les 23 et 24 juillet 2027, on se retrouve au Rano, à Plouhinec, pour la 14ᵉ édition du…",
-      "image": "https://img.openagenda.com/main/67b1c7261966457f8a4dcdd213844d76.base.image.jpg",
+      "image": "https://img.openagenda.com/main/dd14239a654042a18554192e1b96b347.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/le-chant-de-leucalyptus-14",
       "source": "opendatasoft"
     },
