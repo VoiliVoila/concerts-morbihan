@@ -1,42 +1,16 @@
 {
-  "genere_le": "2026-12-18T10:56:21.377Z",
-  "total": 59,
+  "genere_le": "2026-12-19T10:27:28.511Z",
+  "total": 57,
   "par_secteur": {
-    "vannes": 41,
+    "vannes": 40,
     "auray": 1,
-    "lorient": 8,
+    "lorient": 7,
     "lorient-rade": 1,
     "erdeven": 6,
     "etel": 1,
     "quiberon": 1
   },
   "events": [
-    {
-      "id": "coota:hocineetbrieuc22h|2026-12-18",
-      "fin": "2026-12-18T00:00:00",
-      "titre": "HOCINE ET BRIEUC 22H",
-      "debut": "2026-12-18T00:00:00",
-      "ville": "Erdeven",
-      "lieu": "Le Coota",
-      "secteur": "erdeven",
-      "description": "JAZZ MANOUCHE BLUES BERBERE",
-      "image": "https://lecoota.fr/images/thumb/1796480743.jpg",
-      "url": "https://lecoota.fr/concert",
-      "source": "coota"
-    },
-    {
-      "id": "opendatasoft:lacollab4jacidorexorder23knkt|2026-12-18",
-      "fin": "2026-12-18T23:59:00",
-      "titre": "La Collab #4 : Jacidorex, ORDER23, KNKT",
-      "debut": "2026-12-18T23:59:00",
-      "ville": "Quéven",
-      "lieu": "Quéven",
-      "secteur": "lorient",
-      "description": "🔗 La Collab #4 w/ JACIDOREX, Aft6r, KNKT 🔗 Le premier jour des vacances de Noël, direction le V-Club pour lancer les festivités comme il se doit. Préparez-vous à une nuit sous haute tension avec…",
-      "image": "https://img.openagenda.com/main/2cc63e64bd95485dbb443611ff6e7143.base.image.jpg",
-      "url": "https://openagenda.com/shotgun/events/la-collab-4-jacidorex-aft6r-knkt",
-      "source": "opendatasoft"
-    },
     {
       "id": "echonova:vannesallstar16|2026-12-19",
       "fin": "2026-12-19T00:00:00",
@@ -389,6 +363,19 @@
       "source": "coota"
     },
     {
+      "id": "coota:oakveins22h30|2027-02-26",
+      "fin": "2027-02-26T00:00:00",
+      "titre": "OAK VEINS 22H30",
+      "debut": "2027-02-26T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "BLUES ROCK",
+      "image": "https://lecoota.fr/images/thumb/1797539975.jpg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
+    },
+    {
       "id": "echonova:chloeromanesantarelli|2027-02-27",
       "fin": "2027-02-27T00:00:00",
       "titre": "CHLOÉ + ROMANE SANTARELLI",
@@ -399,6 +386,19 @@
       "description": "electro, live",
       "image": "https://lechonova.com/uploads/2026/11/site.jpg",
       "url": "https://lechonova.com/evenement/chloe/",
+      "source": "echonova"
+    },
+    {
+      "id": "echonova:warmuppanoramasurumiatoemyenkovorah|2027-03-05",
+      "fin": "2027-03-05T00:00:00",
+      "titre": "WARM UP PANORAMAS : URUMI + ATOEM + YENKOV + ORAH",
+      "debut": "2027-03-05T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "hardcore, live, techno, trance",
+      "image": "https://lechonova.com/uploads/2026/12/urumi-site.jpg",
+      "url": "https://lechonova.com/evenement/warm-up-panoramas-atoem-yenkov-urumi-orah/",
       "source": "echonova"
     },
     {
@@ -413,32 +413,6 @@
       "image": "https://lechonova.com/uploads/2026/12/atoem-site.jpg",
       "url": "https://lechonova.com/evenement/balances-ouvertes-atoem/",
       "source": "echonova"
-    },
-    {
-      "id": "echonova:warmuppanoramasatoemyenkovurumiorah|2027-03-05",
-      "fin": "2027-03-05T00:00:00",
-      "titre": "WARM UP PANORAMAS : ATOEM + YENKOV + URUMI + ORAH",
-      "debut": "2027-03-05T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "hardcore, live, techno, trance",
-      "image": "https://lechonova.com/uploads/2026/12/urumi-site.jpg",
-      "url": "https://lechonova.com/evenement/warm-up-panoramas-atoem-yenkov-urumi-orah/",
-      "source": "echonova"
-    },
-    {
-      "id": "opendatasoft:warmuppanoramasurumiatoemyenkovorah|2027-03-05",
-      "fin": "2027-03-05T22:00:00",
-      "titre": "WARM UP PANORAMAS : URUMI + ATOEM + YENKOV + ORAH",
-      "debut": "2027-03-05T22:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Echonova",
-      "secteur": "vannes",
-      "description": "⏰ Ouverture des portes : 22H00 – 04H00 Soirée interdite aux mineurs 🌭🍻 Bar et Restauration sur place (Foodtrucks ou petite restauration au bar. Offre variable selon le foodtruck ou les soirées.…",
-      "image": "https://img.openagenda.com/main/8b128e4fb2414473a701218a6784889b.base.image.jpg",
-      "url": "https://openagenda.com/shotgun/events/warm-up-panoramas-atoem-yenkov-urumi-orah",
-      "source": "opendatasoft"
     },
     {
       "id": "echonova:labonumusiqueavecatoeminitiationauxmodulaires|2027-03-06",
@@ -597,19 +571,6 @@
       "source": "opendatasoft"
     },
     {
-      "id": "echonova:bienvenueauclubfabriquedunalbumavecnoepreszow|2027-04-03",
-      "fin": "2027-04-03T00:00:00",
-      "titre": "BIENVENUE AU CLUB : Fabrique d’un album avec Noé Preszow",
-      "debut": "2027-04-03T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "places-limitees",
-      "image": "https://lechonova.com/uploads/2026/12/site2.jpg",
-      "url": "https://lechonova.com/evenement/bienvenue-au-club-fabrique-dun-album-avec-noe-preszow/",
-      "source": "echonova"
-    },
-    {
       "id": "echonova:noepreszowgam1|2027-04-03",
       "fin": "2027-04-03T00:00:00",
       "titre": "NOÉ PRESZOW + GAM1",
@@ -620,6 +581,19 @@
       "description": "pop",
       "image": "https://lechonova.com/uploads/2026/09/noe-site.jpg",
       "url": "https://lechonova.com/evenement/noepreszow/",
+      "source": "echonova"
+    },
+    {
+      "id": "echonova:bienvenueauclubnofuturechanterlengagementen2027avecnoepreszow|2027-04-03",
+      "fin": "2027-04-03T00:00:00",
+      "titre": "BIENVENUE AU CLUB : No future ? Chanter l’engagement en 2027 – avec Noé Preszow",
+      "debut": "2027-04-03T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "places-limitees",
+      "image": "https://lechonova.com/uploads/2026/12/site2.jpg",
+      "url": "https://lechonova.com/evenement/bienvenue-au-club-fabrique-dun-album-avec-noe-preszow/",
       "source": "echonova"
     },
     {
