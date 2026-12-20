@@ -1,6 +1,6 @@
 {
-  "genere_le": "2026-12-19T10:27:28.511Z",
-  "total": 57,
+  "genere_le": "2026-12-20T10:35:00.424Z",
+  "total": 56,
   "par_secteur": {
     "vannes": 40,
     "auray": 1,
@@ -8,48 +8,9 @@
     "lorient-rade": 1,
     "erdeven": 6,
     "etel": 1,
-    "quiberon": 1
+    "quiberon": 0
   },
   "events": [
-    {
-      "id": "echonova:vannesallstar16|2026-12-19",
-      "fin": "2026-12-19T00:00:00",
-      "titre": "VANNES ALL STAR #16",
-      "debut": "2026-12-19T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "a-vous-de-jouer",
-      "image": "https://lechonova.com/uploads/2025/06/477577698-1312028209903896-8190957387047402375-n.jpg",
-      "url": "https://lechonova.com/evenement/vannes-all-star-16/",
-      "source": "echonova"
-    },
-    {
-      "id": "coota:giljoggingettons22h|2026-12-19",
-      "fin": "2026-12-19T00:00:00",
-      "titre": "Gil Jogging et Ton's - 22H",
-      "debut": "2026-12-19T00:00:00",
-      "ville": "Erdeven",
-      "lieu": "Le Coota",
-      "secteur": "erdeven",
-      "description": "Electro Groove Loufoque",
-      "image": "https://lecoota.fr/images/thumb/1796288374.jpeg",
-      "url": "https://lecoota.fr/concert",
-      "source": "coota"
-    },
-    {
-      "id": "opendatasoft:freakypartyisobarsaintpierrequiberonbzh|2026-12-19",
-      "fin": "2026-12-19T21:00:00",
-      "titre": "Freaky Party @Isobar Saint pierre Quiberon BZH",
-      "debut": "2026-12-19T21:00:00",
-      "ville": "Saint-Pierre-Quiberon",
-      "lieu": "L'isobar",
-      "secteur": "quiberon",
-      "description": "Hello les freaks ! On se retrouve à L'isobar le samedi 19 décembre pour une bonne grosse fête de fin d'année. Soundsystem / tattoo / food truck / spectacle magie DJ : - Broke Heretik - Kifmatek…",
-      "image": "https://img.openagenda.com/main/90b3be82f72a4d108e845cafb50c0946.base.image.jpg",
-      "url": "https://openagenda.com/shotgun/events/freaky-party-isobar-saint-pierre-quiberon-bzh",
-      "source": "opendatasoft"
-    },
     {
       "id": "coota:djrakam22h|2026-12-26",
       "fin": "2026-12-26T00:00:00",
@@ -100,6 +61,19 @@
       "description": "PARADIGM x PIANO BARGE — Winter Edition Nouvelle année, nouvelles retrouvailles. Pour ouvrir 2027, PARADIGM reprend place au Piano Barge pour une nouvelle nuit de fête et de partage, dans ce lieu…",
       "image": "https://img.openagenda.com/main/50ddd0f60df14a80abd32238f8a7d8e8.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/paradigm-x-piano-barge-winter-edition",
+      "source": "opendatasoft"
+    },
+    {
+      "id": "opendatasoft:ravegatehardmusiceventbashclub|2027-01-22",
+      "fin": "2027-01-22T23:00:00",
+      "titre": "Rave Gate - Hardmusic Event - Bash Club",
+      "debut": "2027-01-22T23:00:00",
+      "ville": "Vannes",
+      "lieu": "Vannes",
+      "secteur": "vannes",
+      "description": "RAVE GATE — HARD MUSIC EVENT Le vendredi 22 janvier 2027, le Bash Club passe en mode Hard Music. LINE-UP ▪️ Damien RK ▪️ Reedik ▪️ AcidKick ▪️ Vaymin ▪️ Terry MUSIC Techno • Hard Techno • Hardstyle…",
+      "image": "https://img.openagenda.com/main/a07fb222d6b9478b95f0081f182a7a23.base.image.jpg",
+      "url": "https://openagenda.com/shotgun/events/rave-gate-hardmusic-event-bash-club",
       "source": "opendatasoft"
     },
     {
@@ -415,6 +389,19 @@
       "source": "echonova"
     },
     {
+      "id": "coota:supermoon22h30|2027-03-05",
+      "fin": "2027-03-05T00:00:00",
+      "titre": "Supermoon 22H30",
+      "debut": "2027-03-05T00:00:00",
+      "ville": "Erdeven",
+      "lieu": "Le Coota",
+      "secteur": "erdeven",
+      "description": "INDIE/SOUL",
+      "image": "https://lecoota.fr/images/thumb/1797540401.jpeg",
+      "url": "https://lecoota.fr/concert",
+      "source": "coota"
+    },
+    {
       "id": "echonova:labonumusiqueavecatoeminitiationauxmodulaires|2027-03-06",
       "fin": "2027-03-06T00:00:00",
       "titre": "LABONUMUSIQUE AVEC ATOEM : Initiation aux modulaires",
@@ -513,8 +500,8 @@
       "ville": "Saint-Avé",
       "lieu": "L'Echonova",
       "secteur": "vannes",
-      "description": "⏰ Ouverture des portes : 20H00 – Début des concerts : 20H30 🌭🍻 Bar et Restauration sur place 👯 PLACEMENT libre et debout ✌️Pour toute question : billetterie@lechonova.com RUTHEE Ruthee fait…",
-      "image": "https://img.openagenda.com/main/c87b5fcc067e4e7c9f60af99679b9ff3.base.image.jpg",
+      "description": "⏰ Ouverture des portes : 20H00 – Début des concerts : 20H30 🌭🍻 Bar et Restauration sur place 👯 PLACEMENT libre et debout ✌️Pour toute question : billetterie@lechonova.com Soirée proposée en…",
+      "image": "https://img.openagenda.com/main/2022104ff990400dab2eeea5c8b93f38.base.image.jpg",
       "url": "https://openagenda.com/shotgun/events/ruthee-djuno",
       "source": "opendatasoft"
     },
