@@ -1,5 +1,5 @@
 {
-  "genere_le": "2027-01-01T13:24:10.330Z",
+  "genere_le": "2027-01-02T11:57:02.141Z",
   "total": 55,
   "par_secteur": {
     "vannes": 39,
@@ -545,19 +545,6 @@
       "source": "opendatasoft"
     },
     {
-      "id": "echonova:noepreszowgam1|2027-04-03",
-      "fin": "2027-04-03T00:00:00",
-      "titre": "NOÉ PRESZOW + GAM1",
-      "debut": "2027-04-03T00:00:00",
-      "ville": "Saint-Avé",
-      "lieu": "L'Échonova",
-      "secteur": "vannes",
-      "description": "pop",
-      "image": "https://lechonova.com/uploads/2026/09/noe-site.jpg",
-      "url": "https://lechonova.com/evenement/noepreszow/",
-      "source": "echonova"
-    },
-    {
       "id": "echonova:bienvenueauclubnofuturechanterlengagementen2027avecnoepreszow|2027-04-03",
       "fin": "2027-04-03T00:00:00",
       "titre": "BIENVENUE AU CLUB : No future ? Chanter l’engagement en 2027 – avec Noé Preszow",
@@ -568,6 +555,19 @@
       "description": "places-limitees",
       "image": "https://lechonova.com/uploads/2026/12/site2.jpg",
       "url": "https://lechonova.com/evenement/bienvenue-au-club-fabrique-dun-album-avec-noe-preszow/",
+      "source": "echonova"
+    },
+    {
+      "id": "echonova:noepreszowgam1|2027-04-03",
+      "fin": "2027-04-03T00:00:00",
+      "titre": "NOÉ PRESZOW + GAM1",
+      "debut": "2027-04-03T00:00:00",
+      "ville": "Saint-Avé",
+      "lieu": "L'Échonova",
+      "secteur": "vannes",
+      "description": "pop",
+      "image": "https://lechonova.com/uploads/2026/09/noe-site.jpg",
+      "url": "https://lechonova.com/evenement/noepreszow/",
       "source": "echonova"
     },
     {
